@@ -1,0 +1,12 @@
+fastapi
+uvicorn
+python-dotenv
+requests
+azure-identity
+azure-keyvault-secrets
+azure-storage-blob
+cryptography
+langchain
+langchain-openai
+tinydb
+debug2
